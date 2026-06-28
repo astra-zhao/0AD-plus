@@ -1,0 +1,233 @@
+# Translation template for Pyrogenesis.
+# Copyright (C) 2024 Wildfire Games
+# This file is distributed under the same license as the Pyrogenesis project.
+# Translators:
+# AlexKR, 2015
+# Andriy Nahirnjak, 2014
+# Cecil Rhodes, 2020
+# 009ee41e4c490a944b98e20dd0cc29dd_e31b370, 2020
+# Dmytro Ryl'kov, 2018
+# Lemak Maksym, 2022
+# Олег Вормов, 2020
+# Victor Butko, 2014
+# 85c91c3444bcf82d63b07801f727e341, 2020
+# Андрій Бандура, 2016
+# Микола Франчук, 2018,2021
+# Сергій Дубик, 2014
+# Тарас Коржик, 2016
+msgid ""
+msgstr ""
+"Project-Id-Version: 0 A.D.\n"
+"POT-Creation-Date: 2024-08-09 07:17+0000\n"
+"PO-Revision-Date: 2013-06-22 12:54+0000\n"
+"Last-Translator: Lemak Maksym, 2022\n"
+"Language-Team: Ukrainian (http://app.transifex.com/wildfire-games/0ad/language/uk/)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: uk\n"
+"Plural-Forms: nplurals=4; plural=(n % 1 == 0 && n % 10 == 1 && n % 100 != 11 ? 0 : n % 1 == 0 && n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14) ? 1 : n % 1 == 0 && (n % 10 ==0 || (n % 10 >=5 && n % 10 <=9) || (n % 100 >=11 && n % 100 <=14 )) ? 2: 3);\n"
+
+#: i18n/L10n.cpp:346
+msgid "Long strings"
+msgstr "Довгі рядки"
+
+#: lobby/XmppClient.cpp:1024
+msgid "unknown subtype (see logs)"
+msgstr "невідомий підтип (дивитися журнали)"
+
+#: lobby/XmppClient.cpp:1355
+msgid "The certificate is not trusted."
+msgstr "Сертифікат не є довіреним."
+
+#: lobby/XmppClient.cpp:1356
+msgid "The certificate hasn't got a known issuer."
+msgstr "Сертифікат не має відомого видавця."
+
+#: lobby/XmppClient.cpp:1357
+msgid "The certificate has been revoked."
+msgstr "Сертифікат відкликаний."
+
+#: lobby/XmppClient.cpp:1358
+msgid "The certificate has expired."
+msgstr "Термін дії сертифікату минув."
+
+#: lobby/XmppClient.cpp:1359
+msgid "The certificate is not yet active."
+msgstr "Сертифікат ще не активний."
+
+#: lobby/XmppClient.cpp:1360
+msgid "The certificate has not been issued for the peer connected to."
+msgstr "Сертифікат не виданий для однорангового підключеного."
+
+#: lobby/XmppClient.cpp:1361
+msgid "The certificate signer is not a certificate authority."
+msgstr "Підписант сертифіката не є органом сертифікації."
+
+#: lobby/XmppClient.cpp:1383 lobby/XmppClient.cpp:1427
+#: lobby/XmppClient.cpp:1466
+msgid "Error"
+msgstr "Помилка"
+
+#: lobby/XmppClient.cpp:1386 lobby/XmppClient.cpp:1430
+msgid "No error"
+msgstr "Немає помилки"
+
+#: lobby/XmppClient.cpp:1388
+msgid "Player already logged in"
+msgstr "Гравець уже ввійшов у систему"
+
+#: lobby/XmppClient.cpp:1390
+msgid "Forbidden"
+msgstr "Заборонено"
+
+#: lobby/XmppClient.cpp:1392
+msgid "Internal server error"
+msgstr "Внутрішня помилка сервера"
+
+#: lobby/XmppClient.cpp:1396
+msgid "Not allowed"
+msgstr "Не дозволено"
+
+#: lobby/XmppClient.cpp:1397
+msgid "Not authorized"
+msgstr "Не авторізовано"
+
+#: lobby/XmppClient.cpp:1400
+msgid "Recipient temporarily unavailable"
+msgstr "Одержувач тимчасово недоступний"
+
+#: lobby/XmppClient.cpp:1402
+msgid "Registration required"
+msgstr "Потрібна реєстрація"
+
+#: lobby/XmppClient.cpp:1406
+msgid "Service unavailable"
+msgstr "Сервіс недоступний"
+
+#: lobby/XmppClient.cpp:1411 lobby/XmppClient.cpp:1450
+msgid "Unknown error"
+msgstr "Невідома помилка"
+
+#: lobby/XmppClient.cpp:1431
+msgid "Stream error"
+msgstr "Помилка потоку"
+
+#: lobby/XmppClient.cpp:1432
+msgid "The incoming stream version is unsupported"
+msgstr "Версія вхідного потоку не підтримується"
+
+#: lobby/XmppClient.cpp:1433
+msgid "The stream has been closed by the server"
+msgstr "Потік був закритий сервером"
+
+#: lobby/XmppClient.cpp:1437
+msgid "An I/O error occurred"
+msgstr "Виникла помилка вводу/виводу"
+
+#: lobby/XmppClient.cpp:1439
+msgid "The connection was refused by the server"
+msgstr "Підключення було розірвано сервером"
+
+#: lobby/XmppClient.cpp:1440
+msgid "Resolving the server's hostname failed"
+msgstr "Дозволення ім'я власника сервера не вдалося"
+
+#: lobby/XmppClient.cpp:1441
+msgid "This system is out of memory"
+msgstr "Ця система не має достатньої кількості пам’яті"
+
+#: lobby/XmppClient.cpp:1443
+msgid ""
+"The server's certificate could not be verified or the TLS handshake did not "
+"complete successfully"
+msgstr "Сертифікат сервера не вдалося перевірити або успішно виконати рукостискання TLS"
+
+#: lobby/XmppClient.cpp:1444
+msgid "The server did not offer required TLS encryption"
+msgstr "Сервер не запропонував необхідне шифрування TLS"
+
+#: lobby/XmppClient.cpp:1446
+msgid "Authentication failed. Incorrect password or account does not exist"
+msgstr "Аутентифікацію не вдалося. Неправильний пароль або обліковий запис не існує"
+
+#: lobby/XmppClient.cpp:1447
+msgid "The user or system requested a disconnect"
+msgstr "Користувач або система вимагали відключення"
+
+#: lobby/XmppClient.cpp:1448
+msgid "There is no active connection"
+msgstr "Немає активного підключення"
+
+#: lobby/XmppClient.cpp:1469
+msgid "Your account has been successfully registered"
+msgstr "Ваш обліковий запис було успішно зареєстровано"
+
+#: lobby/XmppClient.cpp:1470
+msgid "Not all necessary information provided"
+msgstr "Надана не вся необхідна інформація"
+
+#: lobby/XmppClient.cpp:1471
+msgid "Username already exists"
+msgstr "Користувач з таким ім'ям вже існує"
+
+#: ps/ModIo.cpp:266
+#, c-format
+msgid "Failure while starting querying for game id. Error: %s; %s."
+msgstr "Помилка під час запуску запиту на ідентифікатор гри. Помилка: %s; %s."
+
+#: ps/ModIo.cpp:296
+#, c-format
+msgid "Failure while starting querying for mods. Error: %s; %s."
+msgstr "Помилка під час запуску запитів для модифікацій. Помилка: %s; %s."
+
+#: ps/ModIo.cpp:322
+#, c-format
+msgid "Could not create mod directory: %s."
+msgstr "Не вдалося створити каталог модифікацій: %s."
+
+#: ps/ModIo.cpp:347
+#, c-format
+msgid "Could not open temporary file for mod download: %s."
+msgstr "Не вдалося відкрити тимчасовий файл для завантаження модифікацій: %s."
+
+#: ps/ModIo.cpp:357
+#, c-format
+msgid "Failed to start the download. Error: %s; %s."
+msgstr "Не вдалося розпочати завантаження. Помилка: %s; %s."
+
+#: ps/ModIo.cpp:402
+#, c-format
+msgid "Asynchronous download failure: %s, %s."
+msgstr "Помилка асинхронного завантаження: %s, %s."
+
+#: ps/ModIo.cpp:430
+#, c-format
+msgid "Download failure. Server response: %s; %s."
+msgstr "Помилка завантаження. Відповідь сервера: %s; %s."
+
+#: ps/ModIo.cpp:536
+msgid "Mismatched filesize."
+msgstr "Невідповідний розмір файлу."
+
+#: ps/ModIo.cpp:554
+#, c-format
+msgid "Invalid file. Expected md5 %s, got %s."
+msgstr "Невірний файл. Очікуваний md5 %s, отриманий %s."
+
+#: ps/ModIo.cpp:569
+msgid "Failed to compute final hash."
+msgstr "Не вдалося розрахувати остаточний хеш."
+
+#: ps/ModIo.cpp:575
+msgid "Failed to verify signature."
+msgstr "Не вдалося перевірити підпис."
+
+#: ps/scripting/JSInterface_Debug.cpp:87
+msgid "custom build"
+msgstr "користувацька збірка"
+
+#: renderer/Renderer.cpp:690 renderer/Renderer.cpp:816
+#, c-format
+msgid "Screenshot written to '%s'"
+msgstr "Знімок екрану записаний до '%s'"

@@ -1,0 +1,51 @@
+# macOS
+.DS_Store
+*.bak
+
+# Editor / IDE
+.vscode/
+.idea/
+.codegraph/
+*.swp
+
+# Game data (CC-BY-SA, distributed separately as 0ad-*-unix-data tarball)
+binaries/data/mods/public/public.zip
+binaries/data/mods/mod/mod.zip
+
+# Compiled engine binaries
+binaries/system/*
+!binaries/system/readme.txt
+!binaries/system/.keep
+
+# Generated build artifacts (premake / make)
+build/workspaces/gcc/
+build/workspaces/xcode4/
+build/coverage/*
+!build/coverage/.gitkeep
+
+# Third-party libraries (built by libraries/build-macos-libs.sh)
+libraries/macos/
+libraries/pkgconfig/
+
+# Downloaded / extracted upstream sources
+libraries/source/spidermonkey/mozjs-*.tar.*
+libraries/source/spidermonkey/firefox-*
+libraries/source/spidermonkey/mozjs-*/
+libraries/source/spidermonkey/lib/
+libraries/source/spidermonkey/bin/
+libraries/source/spidermonkey/include-debug/
+libraries/source/spidermonkey/include-release/
+libraries/source/spidermonkey/mozbuild-state/
+libraries/source/premake-core/premake-core-*.tar.*
+libraries/source/premake-core/bin/
+libraries/source/premake-core/build/
+libraries/source/cxxtest-4.4/build/
+libraries/source/fcollada/build/
+libraries/source/nvtt/build/
+libraries/source/nvtt/nvtt-*.tar.*
+libraries/source/spirv-reflect/build/
+libraries/source/*/.already-built
+
+# Runtime / user data
+binaries/data/config/
+binaries/logs/
